@@ -1,0 +1,6 @@
+"post_id","username","content","like_count","comment_count","engagement_score"
+4,"megha","Triggers make databases smart.",1,0,2
+1,"rahul","Learning PostgreSQL analytics!",3,2,12
+2,"ananya","Backend development is fun!",2,1,7
+3,"vikram","Window functions are powerful.",4,2,14
+5,"arjun","SQL ranking queries are interesting.",3,1,9
